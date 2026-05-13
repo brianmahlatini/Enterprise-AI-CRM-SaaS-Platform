@@ -1,6 +1,6 @@
 # Enterprise AI CRM SaaS Platform
 
-A senior-level fullstack portfolio project for a multi-tenant CRM SaaS platform inspired by Salesforce and HubSpot. Companies can register their own workspace, manage customers and sales workflows, use AI-assisted CRM actions, process subscription billing, receive real-time team updates, and run the full stack locally with Docker.
+An enterprise-grade fullstack portfolio project for a multi-tenant CRM SaaS platform inspired by Salesforce and HubSpot. Companies can register their own workspace, manage customers and sales workflows, use AI-assisted CRM actions, process subscription billing, receive real-time team updates, and run the full stack locally with Docker.
 
 The project is intentionally split into separate backend and frontend folders:
 
@@ -732,7 +732,7 @@ Or clear site data for `localhost`.
 - Use Stripe test keys locally and live keys only in production secrets.
 - Use a strong JWT signing key in production.
 
-## Senior-Level Concepts Demonstrated
+## Engineering Concepts Demonstrated
 
 - Clean Architecture and dependency inversion
 - CQRS and MediatR
